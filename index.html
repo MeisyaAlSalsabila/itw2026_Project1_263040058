@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="in">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -12,14 +12,14 @@
 <header>
     <nav>
         <div class="logo">
-            <h1 class="nav-logo">PORTOFOLIO </h1>
+            <a href="#hero" class="nav-logo">PORTOFOLIO | Meisya Al Salsabila</a> 
         </div>
         <ul class="nav-links">
-            <li><a href="#hero">Home</a></li>
-            <li><a href="#about">About</a></li>
-            <li><a href="#skills">Skills</a></li>
-            <li><a href="#project">Project</a></li>
-            <li><a href="#contact">Contact</a></li>
+            <li><a href="#hero">Beranda</a></li>
+            <li><a href="#Tentang">Tentang</a></li>
+            <li><a href="#Keahlian">Keahlian</a></li>
+            <li><a href="#Proyek">Proyek</a></li>
+            <li><a href="#Kontak">Kontak</a></li>
         </ul>
     </nav>
 </header>
@@ -28,45 +28,66 @@
 
     <!-- HERO -->
      <section id="hero" >
-            <img src="img/profil.png" alt="Profil Saya" class="profil">
-        
-        <div class="tagline">
-        <p>Belajar, Bertumbuh, dan Berkreasi. </p>
-        </div>
+         <div class="tagline"> Belajar, Bertumbuh, dan Berkreasi.</div>
+            <img src="img/profil.png" alt="Profil Saya" class="profil">       
 
      </section>
 
-    <!-- ABOUT -->
-      <section id="about">
-        <h2>Hi, Nama saya Meisya Al Salsabila</h2>
-        <p>Saya seorang mahasiswa jurusan Teknik Informatika di Universitas Pasundan.</p>
+    <!-- Tentang -->
+      <section id="Tentang">
+        <h2>Halo! Saya Meisya, mahasiswa Teknik Informatika di Universitas Pasundan yang memiliki ketertarikan di bidang teknologi informasi dan pengembangan perangkat lunak.</h2>
+        <p>Memiliki latar belakang pendidikan Teknik Komputer dan Jaringan (TKJ), saya telah mengenal dasar-dasar jaringan komputer, pemrograman, serta pengelolaan sistem. Saya senang mempelajari hal-hal baru, mengeksplorasi teknologi, dan mengembangkan kemampuan melalui berbagai proyek dan pengalaman.</p>
+        <p>Saya adalah pribadi yang memiliki rasa ingin tahu tinggi, bertanggung jawab, dan memiliki semangat untuk terus belajar serta berkembang. Ke depannya, saya berharap dapat mengembangkan kemampuan dan berkontribusi dalam menciptakan solusi teknologi yang bermanfaat.</p>
       </section>
 
-    <!-- SKILLS -->
-        <section id="skills">
-            <h2>My Skills</h2>
+    <!-- Keahlian -->
+        <section id="Keahlian">
+            <h2> Keahlian Saya</h2>
+            <p>Beberapa Kemampuan yang saya miliki:</p>
+
+            <div class="skill-kategori">
+            <h3> Pengembangan Web</h3>
             <ul>
                 <li>HTML</li>
-                <li>CSS</li>
+                <li>CSS</li>   
             </ul>
-        </section>
-
-    <!-- PROJECT -->
-        <section id="project">
-            <h2>My Project</h2>
+            </div>
+            <div class="skill-kategori">
+                <h3>Jaringan & Dukungan TI</h3>
             <ul>
-                <li>Project 1</li>
-                <li>Project 2</li>
+               <li>VirtualBox</li> 
+               <li>Git dan Github</li>
+            </ul>
+            </div>
+            <div class="skill-kategori">
+                <h3>Desain</h3>
+            <ul>
+                <li>Canva</li>
+                <li>Capcut</li>
+            </ul>
+            </div>
+
+        </section>
+
+    <!-- Proyek -->
+        <section id="Proyek">
+            <h2> Proyek Saya</h2>
+            <ul>
+                <li>Proyek 1</li>
+                <li>Proyek 2</li>
             </ul>
         </section>
 
-    <!-- CONTACT -->
-        <section id="contact">
-            <h2>Contact Me</h2>
-            <p>Terima kasih sudah mengunjungi portfolio saya.</p>
+    <!-- Kontak -->
+        <section id="Kontak">
+            <h2>Kontak Saya</h2>
+            <p>Terima kasih sudah mengunjungi portofolio saya.</p>
             <p>Jika ingin berdiskusi, bertukar ide, atau
             bekerja sama, silakan hubungi saya melalui
             form berikut atau media sosial saya.</p>
+
+            <label for="nama">Nama</label>
+            <input type="email" id="nama" name="nama" autocomplete="email" required>
 
         </section>
 </main>

@@ -57,16 +57,17 @@ h1 {
 }
 
 h2 {
-    font-family: 'IBM Plex Mono', 'Inter';
+    font-family: var(--font-judul);
     font-weight: 700;
     font-size:2rem;
     margin-bottom: 15px;
 }
 
 p {
-    font-family: 'Inter';
+    font-family: var(--font-form);
     font-weight: 400;
-    font-size: 1rem;
+    font-size: 1.15rem;
+    line-height: 1.5;
     margin-bottom: 10px;
 }
 
@@ -148,25 +149,89 @@ nav .nav-links a {
 .hero-teks {
     max-width: 500px;
 }
-    
+
+/* HERO TEKS  */
+.hero-teks h1 {
+    font-size: 4rem;
+    font-weight: 700;
+    line-height: 1.05;
+}
+
+.hero-teks h1 span {
+    display: block;
+    font-style: italic;
+    font-weight: 300;
+}
+
+.tombol {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 12px 24px;
+    background-color: var(--burgundy);
+    color: var(--ivory);
+    font-family: var(--font-isi);
+    transition: background-color 0.3s;
+}
+
+.tombol:hover {
+    background-color: var(--gold);
+    color: var(--burgundy);
+}
+
+
 #hero .tagline {
     color: var(--burgundy);
     font-weight: bold;
 }
 
-main .profil {
+/* BAGIAN PROFIL */
+.bingkai {
+    position: relative;
     width: 300px;
-    height: 380px;
-    object-fit: cover;
-    border-radius: 150px 150px 11px 11px;
-    box-shadow: 0 8px 25px rgba(32, 55, 43, 0.15);
-    transition: 0.4s ease;
+    aspect-ratio: 380 / 440;
 }
 
-.profil:hover {
-    transform: scale(1.05);
-    box-shadow: 0 12px 30px rgba(32, 55, 43, 0.25);
+.bingkai .profil {
+    position: absolute;
+    top: 12%;
+    left: 10%;
+    width: 79%;
+    height: 81%;
+    object-fit: cover;
+    border-radius: 50% 50% 0 0 / 35% 35% 0 0 ;
 }
+
+.ornamen {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+}
+
+.mawar {
+    transform-origin: 15% 90%;
+    animation: mekar 1.2s ease-out, goyang 5s ease-in-out 1.2s infinite alternate;
+}
+
+@keyframes mekar {
+    from { opacity: 0;}
+    to {opacity: 1;}
+}
+
+@keyframes goyang {
+    from {transform: rotate(0deg);}
+    to {transform: rotate(1.5deg);}
+}
+
+#hero:target .mawar {
+    animation: muncul 2s;
+} 
+
+@keyframes muncul {
+    from {opacity: 0;}
+    to {opacity: 1;}
+}
+
 
 #tentang {
     padding: 40px;
@@ -281,4 +346,35 @@ main .profil {
 
 #kontak button:hover {
     background-color: var(--gold);
+}
+
+/* UNTUK DI HP */
+@media (max-width: 800px) {
+    #hero {
+        flex-direction: column;
+        text-align: center;
+        gap: 30px;
+        padding: 30px 20px;
+    }
+
+    .skill-list,
+    .project-list {
+        grid-template-columns: 1fr;
+    }
+
+    nav,
+    nav .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+    }
+
+    nav {
+        padding: 10px 20px;
+        font-size: 14px;
+    }
+
+    #tentang, #keahlian, #proyek, #kontak {
+        padding: 30px 20px;
+    }
 }

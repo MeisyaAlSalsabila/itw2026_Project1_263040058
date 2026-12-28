@@ -81,6 +81,16 @@ ul, li {
     list-style: none;
 }
 
+.nomor {
+    display: block;
+    font-family: var(--font-judul);
+    font-style: italic;
+    font-weight: 300;
+    font-size: 4rem;
+    line-height: 1;
+    color: var(--red);
+}
+
 /* AGAR 1 SECTION 1 HALAMAN */
 #hero,#tentang, #keahlian, #proyek, #kontak {
     min-height: calc(100vh - var(--tinggi-nav));
@@ -314,7 +324,7 @@ nav .nav-links a {
 }
 
 #keahlian h3{
-    color: var(--gold);
+    color: var(--burgundy);
 }
 
 .skill-kategori {
@@ -352,6 +362,13 @@ nav .nav-links a {
     text-align: center;
 }
 
+#proyek h2 {
+    width: 100%;
+    max-width: 800px;
+    margin: 0 auto 20px;
+    padding-bottom: 10px;
+    border-bottom: 3px double var(--burgundy);
+}
 .project-list {
     display: grid;
     grid-template-columns: 1fr;
@@ -361,6 +378,11 @@ nav .nav-links a {
     width: 100%;
     text-align: left;
 }
+
+.project-card:nth-child(odd) .nomor {
+    text-align: right;
+}
+
 .project-card {
     display: flow-root;
     border-bottom: 1px solid var(--burgundy);
@@ -373,6 +395,11 @@ nav .nav-links a {
     margin: 0 20px 10px 0;
     transform: rotate(-3deg);
     transition: transform 0.3s ;
+    border: 10px solid white;
+    border-bottom-width: 30px ;
+}
+.project-card:first-child img {
+    width: 26%;
 }
 
 .project-card:nth-child(even) img {
@@ -381,7 +408,7 @@ nav .nav-links a {
     transform: rotate(3deg);
 }
 
-.project-card:nth-child(even) h3 {
+.project-card:nth-child(odd) h3 {
     text-align: right;
 
 }
@@ -397,6 +424,19 @@ nav .nav-links a {
     float: left;
     margin-left: 8px;
     line-height: 1;
+}
+
+.project-card a {
+    display: inline-block;
+    padding: 8px 16px;
+    border: 1px solid var(--burgundy);
+    color: var(--burgundy);
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.project-card a:hover {
+    background-color: var(--burgundy);
+    color: var(--ivory);
 }
 
 
@@ -484,14 +524,42 @@ nav .nav-links a {
         padding: 30px 20px;
     }
     
+    #proyek h2 {
+        font-size: 1.6rem;
+        margin-bottom: 12px;
+    }
     .project-card img,
+    .project-card:first-child img,
     .project-card:nth-child(even) img {
-        float: none;
-        width: 100%;
-        margin: 0 0 12px;
+        float: left;
+        width: 40%;
+        margin: 6px 12px 6px 0;
+        transform: rotate(0deg);
     }
 
     .project-card:nth-child(even) h3 {
         text-align: left;
     }
+
+    .project-card h3 {
+        margin-bottom: 10px;
+    }
+
+    .project-card p {
+        font-size: 0.95rem;
+    }
+
+    .nomor,
+    .project-card:nth-child(even) {
+        text-align: left;
+        font-size: 2.5rem;
+    }
+
+    .project-card a {
+        display: inline-block;
+        padding: 4px 10px;
+        font-size: 0.85rem;
+    }
+
+    
 }

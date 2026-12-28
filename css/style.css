@@ -236,8 +236,7 @@ nav .nav-links a {
 #tentang {
     padding: 40px;
     border-radius: 19px;
-    text-align: center;
-    
+    text-align: center;   
 }
 
 #tentang h2 {
@@ -249,6 +248,7 @@ nav .nav-links a {
     justify-content: center;
     gap: 40px;
     text-align: left;
+
 }
 
 .tentang-foto {
@@ -284,7 +284,7 @@ nav .nav-links a {
     margin-top: 4px;
     font-family: var(--font-form);
     font-size: 1rem;
-    font-weight: 400;
+    font-weight: 500;
     color: var(--brown);
 }
 
@@ -317,15 +317,31 @@ nav .nav-links a {
 }
 
 .skill-kategori {
-    padding: 20px;
-    border: 2px solid var(--gold);
-    border-radius: 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    padding: 20px 0;
+    border-top: 1px solid var(--burgundy);
+    text-align: left;
+    transition: transform 0.3s;
+}
+
+.skill-kategori:hover {
+    transform: translateX(15px);
 }
 
 .skill-list {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 20px;
+    width: 100%;
+    max-width: 700px;
+    margin: 20px auto 0;
+}
+
+.skill-kategori ul {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    gap: 16px;
 }
 
 /* SECTION PROYEK */

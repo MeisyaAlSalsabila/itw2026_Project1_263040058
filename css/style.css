@@ -563,6 +563,14 @@ nav .nav-links a {
         transition: max-height 0.3s;
     }
 
+    nav .nav-links a {
+        transition: color 0.3s;
+    }
+
+    nav .nav-links a:hover {
+        color: var(--gold);
+    }
+
     .hamburger {
         display: block;
         color: var(--ivory);

@@ -27,7 +27,7 @@
 /* DASAR */
 html {
     scroll-behavior: smooth;
-    background-color: var(--ivory);
+    background-color: var(--burgundy);
 }
 
 body::before {
@@ -35,7 +35,7 @@ body::before {
     position: fixed;
     inset: 0;
     z-index: -1;
-    background-image: url("../img/BG/bg-terang.svg");
+    background-image: url("../img/latar/bg-terang.svg");
     background-size: cover;
     background-position: center;
 }
@@ -139,11 +139,20 @@ nav .nav-links {
     list-style: none;
     margin: 0;
     padding: 0;
-    gap: 30px;
+    gap: 30px; 
+    
 }
 nav .nav-links a {
     font-weight: bold;
     text-decoration: none;
+}
+
+#menu-toggle {
+    display: none;
+}
+
+.hamburger {
+    display: none;
 }
 
 /* SECTION MAIN */
@@ -469,7 +478,7 @@ nav .nav-links a {
 }
 
 .sosmed a {
-    columns: var(--burgundy);
+    color: var(--burgundy);
 }
 
 .pos-kiri, 
@@ -505,6 +514,7 @@ nav .nav-links a {
 
 #kontak button:hover {
     background-color: var(--gold);
+    color: var(--burgundy);
 }
 
 /* UNTUK DI HP */
@@ -534,16 +544,34 @@ nav .nav-links a {
         grid-template-columns: 1fr;
     }
 
-    nav,
-    nav .nav-links {
+    nav {
         flex-wrap: wrap;
-        justify-content: center;
-        gap: 10px;
+        padding: 10px 16px;
+        font-size: 14px;
     }
 
-    nav {
-        padding: 10px 20px;
-        font-size: 14px;
+    .nav-logo {
+        font-size: 15px;
+        white-space: nowrap;
+    }
+    nav .nav-links {
+        width: 100%;
+        flex-direction: column;
+        gap: 10px;
+        max-height: 0;
+        overflow: hidden;
+        transition: max-height 0.3s;
+    }
+
+    .hamburger {
+        display: block;
+        color: var(--ivory);
+        font-size: 28px;
+        cursor: pointer; 
+    }
+
+    #menu-toggle:checked ~ .nav-links {
+        max-height: 300px;
     }
 
     #tentang, #keahlian, #proyek, #kontak {
@@ -563,7 +591,7 @@ nav .nav-links a {
         transform: rotate(0deg);
     }
 
-    .project-card:nth-child(even) h3 {
+    .project-card:nth-child(odd) h3 {
         text-align: left;
     }
 
@@ -575,10 +603,13 @@ nav .nav-links a {
         font-size: 0.95rem;
     }
 
-    .nomor,
-    .project-card:nth-child(even) {
+    .project-card:nth-child(odd) .nomor {
         text-align: left;
+    }
+
+    .nomor {
         font-size: 2.5rem;
+
     }
 
     .project-card a {
@@ -595,5 +626,7 @@ nav .nav-links a {
         border-right: none;
         padding-right: 0;
     }
+
+
     
 }

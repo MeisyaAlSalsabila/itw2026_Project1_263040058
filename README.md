@@ -32,10 +32,10 @@ Website portofolio satu halaman yang memperkenalkan saya sebagai mahasiswa Tekni
 
 - Foto profil dan tangkapan layar proyek: milik pribadi.
 - `img/latar/bg-terang.svg`, `img/profil/bingkai-gotik.svg`, `img/profil/mawar-gotik.svg`: gambar dibuat dengan AI (Claude).
-- `img/icon.png`: dibuat dengan AI (Claude) memakai font Fraunces.
+- `img/profi/icon.png`: dibuat dengan AI (Claude) memakai font Fraunces.
 - Font: Google Fonts (lisensi SIL Open Font License).
 
-# AI Log
+## AI Log
 
 | Tanggal | Tool | Untuk apa | Yang saya ambil |
 |---|---|---|---|
@@ -45,11 +45,11 @@ Website portofolio satu halaman yang memperkenalkan saya sebagai mahasiswa Tekni
 | 26 Des 2026 | Claude | Penjelasan konsep CSS dan cek error | Penjelasan dan perbaikan |
 | 26 Des 2026 | Claude | Latar belakang, bingkai, dan mawar | Gambar SVG buatan AI |
 | 27 Des 2026 | Claude | Kode responsive (media query) | Kode dari AI, saya pasang dan sesuaikan |
-| 28 Des 2026 | Claude | Favicon  | Gambar favicon |
+| 28 Des 2026 | Claude | icon  | Gambar icon |
 | 29 Des 2026 | ChatGPT | Menyusun ide struktur dan isi bagian Skills | Referensi kategori Web Development, Networking & IT Support, serta Design & Productivity |
 | 29 Des 2026 | Claude | Cara membuat hamburger menu | mempelajari dan saya sesuaikan lagi |
 
 ## Bonus yang diklaim
 - Lighthouse: Accessibility 94, SEO 100
-[Hasil Lighthouse](img/lighthouse.png)
+![Hasil Lighthouse](img/lighthouse.png)
 - Komponen CSS-only: accordion di section Tentang (index.html, tag details)

@@ -145,6 +145,11 @@ nav .nav-links {
 nav .nav-links a {
     font-weight: bold;
     text-decoration: none;
+    transition: color 0.3s;
+}
+
+nav .nav-links a:hover {
+    color: var(--gold);
 }
 
 #menu-toggle {

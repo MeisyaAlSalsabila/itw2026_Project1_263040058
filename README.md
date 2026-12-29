@@ -53,3 +53,4 @@ Website portofolio satu halaman yang memperkenalkan saya sebagai mahasiswa Tekni
 - Lighthouse: Accessibility 94, SEO 100
 ![Hasil Lighthouse](img/lighthouse.png)
 - Komponen CSS-only: accordion di section Tentang (index.html, tag details)
+- Form terkirim: Formspree (index.html, tag form)
